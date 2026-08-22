@@ -1,15 +1,35 @@
 import cosas.*
-
 object rosa {
-    method peso() = remera.peso() >=2000
-}
+    var objeto = remera
+    method cambiarOtroObjeto(cambiarObjeto) {
+      objeto = cambiarObjeto
+    }
 
-object Estefania {
+    method peso() = objeto.peso() <=2000
 }
+object estefania {
+    var objeto = remera
+    method cambiarOtroObjeto(cambiarObjeto) {
+      objeto = cambiarObjeto
+    }
 
-object Luisa {
+    method objeto() = objeto.esColorFuerte()
 }
+object luisa {
+    var objeto = remera
+    method cambiarOtroObjeto(cambiarObjeto) {
+      objeto = cambiarObjeto
+    }
 
-object Juan {
-    method peso() = sinDefinir.peso() <=1200 && sinDefinir.peso() >=1800
+    method objeto() = objeto.esBrilloso()
+}
+object juan {
+    var objeto = remera
+    method cambiarOtroObjeto(cambiarObjeto) {
+      objeto = cambiarObjeto
+    }
+
+    method objeto() = (objeto.peso() >=1200 && objeto.peso() <=1800)
+                      ||
+                      not(objeto.esBrilloso())
 }
